@@ -1,0 +1,28 @@
+# Chef's Choice – Safa & Christos
+Schoolproject Aventus, periode 4. PHP 8+, MySQL, HTML, CSS en JavaScript.
+
+## Installatie met XAMPP (macOS en Windows)
+1. Installeer XAMPP met PHP 8.2 of hoger: https://www.apachefriends.org/download.html.
+2. Start Apache en MySQL in XAMPP.
+3. Pak de map Chefs-Choice uit in htdocs. Mac: /Applications/XAMPP/xamppfiles/htdocs/ ; Windows: C:/xampp/htdocs/.
+4. Open http://localhost/phpmyadmin/ en importeer database/schema.sql en daarna database/seed.sql. Gebruik een lokale testdatabase; seed zet demo-wachtwoorden opnieuw.
+5. Open http://localhost/Chefs-Choice/public/ in je browser. Gebruik niet Live Server.
+6. Standaard database: 127.0.0.1:3306, root, leeg wachtwoord, chefs_choice. Afwijkende instellingen via DB_HOST, DB_PORT, DB_USER, DB_PASSWORD of lokaal src/database.php. Deel geen echte wachtwoorden via Git.
+7. Iedere teamgenoot importeert de database op zijn eigen laptop. Git synchroniseert alleen bestanden, niet de lokale database.
+
+Gebruik uitsluitend lokaal. De map public is bedoeld als document root bij een eventuele aparte serverconfiguratie; stel de webshop niet publiek beschikbaar via htdocs.
+
+## Demoaccounts (uitsluitend lokaal)
+- Klant: emma@example.test
+- Admin: admin@example.test
+- Wachtwoord voor beide: ChefDemo2026!
+- FIRSTCHEF: 10% bij eerste bestelling; CHEF5: 5% (extra democode).
+
+## Functionaliteiten
+Catalogus, filters, productdetails, winkelwagen, kortingscodes, testcheckout met voorraadcontrole, registratie, login, bestelgeschiedenis, retouraanvraag, reviews, recepten, cadeaubonontwerp en adminbeheer. Chef's Corner op de homepage bevat voorbeeldtips. Productafbeeldingen zijn illustraties. Geen echte betalingen, verzending, e-mail of inwisselbare cadeaubonnen. Reviews vereisen een account. Producten met bestelregels kunnen niet worden verwijderd wegens referentiële integriteit.
+
+## GitHub
+Accepteer https://classroom.github.com/a/E5Df7u-i, clone de toegewezen repository en kopieer de projectbestanden daarin. Maak eigen commits en branches en controleer wijzigingen samen. Er is geen externe repository aangemaakt of gepusht door deze levering.
+
+## Testen
+Zie TESTRAPPORT.md. PHP-syntax is gecontroleerd; MySQL en browser moeten lokaal nog worden getest. Gebruik geen echte persoonsgegevens. Dit is een lokale schooldemo, geen productieklare webshop.

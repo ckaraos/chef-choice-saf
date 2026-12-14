@@ -1,0 +1,4 @@
+<?php
+require_once __DIR__ . '/../src/shop.php'; $error='';
+if ($_SERVER['REQUEST_METHOD']==='POST') { verifyPost(); $stmt=database()->prepare('SELECT * FROM users WHERE email=?'); $stmt->execute([trim($_POST['email'] ?? '')]); $u=$stmt->fetch(); if ($u && password_verify($_POST['password'] ?? '',$u['password_hash'])) { session_regenerate_id(true); unset($u['password_hash']); $_SESSION['user']=$u; redirect('account.php'); } $error='Onjuiste inloggegevens.'; }
+$title='Inloggen'; require __DIR__ . '/../templates/header.php'; ?><section class="section"><h1>Inloggen</h1><p role="alert"><?= escape($error) ?></p><form class="stack" method="post"><?php csrfField(); ?><label>E-mail<input type="email" name="email" required></label><label>Wachtwoord<input type="password" name="password" required></label><button class="button">Inloggen</button></form><a href="register.php">Account aanmaken</a></section><?php require __DIR__ . '/../templates/footer.php'; ?>

@@ -1,0 +1,2 @@
+<?php
+require_once __DIR__ . '/../src/shop.php'; requireUser(); if ($_SERVER['REQUEST_METHOD']!=='POST') redirect('products.php'); verifyPost(); $id=(int)($_POST['id'] ?? 0); $rating=(int)($_POST['rating'] ?? 0); $body=trim($_POST['body'] ?? ''); if ($rating>=1 && $rating<=5 && $body && strlen($body)<=1000 && getProduct(database(),$id)) database()->prepare('INSERT INTO reviews (product_id,user_id,rating,body) VALUES (?,?,?,?)')->execute([$id,user()['id'],$rating,$body]); redirect('product.php?id='.$id);
