@@ -23,3 +23,9 @@ INSERT IGNORE INTO users (id,name,email,password_hash,role) VALUES
 (3,'Thomas','thomas@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
 (4,'Noah','noah@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
 (5,'Sara','sara@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer');
+INSERT IGNORE INTO discount_codes (code,percent,first_only) VALUES ('FIRSTCHEF',10,TRUE),('CHEF5',5,FALSE);
+INSERT IGNORE INTO recipes (id,title,body) VALUES (1,'Pasta met truffelolie','Kook pasta, meng met Parmezaan en voeg na het koken een beetje truffelolie toe.'),(2,'Goudgele saffraanrijst','Laat saffraan trekken in warm water en voeg toe aan rijst tijdens het koken.');
+INSERT IGNORE INTO product_recipes VALUES (13,1),(14,2);
+
+INSERT IGNORE INTO users (name,email,password_hash,role) VALUES ('Demo admin','admin@example.test','$2y$12$I3MS21jLjXFwFTuuRS2e6ehBGZIn2PDELZZTJQHIQA6yq5ddIqCVW','admin');
+UPDATE users SET password_hash='$2y$12$I3MS21jLjXFwFTuuRS2e6ehBGZIn2PDELZZTJQHIQA6yq5ddIqCVW' WHERE email IN ('emma@example.test','lisa@example.test','thomas@example.test','noah@example.test','sara@example.test');
