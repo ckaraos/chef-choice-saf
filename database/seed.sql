@@ -1,0 +1,25 @@
+USE chefs_choice;
+INSERT IGNORE INTO categories (id,name) VALUES (1,'Messen'),(2,'Kookgerei'),(3,'Bakbenodigdheden'),(4,'Ingrediënten');
+INSERT IGNORE INTO products (id,category_id,name,description,price,stock,image) VALUES
+(1,1,'Japans koksmes','Japans koksmes voor hobbykoks die graag met kwaliteitsproducten koken.',89.95,11,'product-1.svg'),
+(2,1,'Santokumes','Santokumes voor hobbykoks die graag met kwaliteitsproducten koken.',69.95,12,'product-2.svg'),
+(3,1,'Broodmes','Broodmes voor hobbykoks die graag met kwaliteitsproducten koken.',39.95,13,'product-3.svg'),
+(4,1,'Officemes','Officemes voor hobbykoks die graag met kwaliteitsproducten koken.',24.95,14,'product-4.svg'),
+(5,2,'Gietijzeren koekenpan','Gietijzeren koekenpan voor hobbykoks die graag met kwaliteitsproducten koken.',49.95,15,'product-5.svg'),
+(6,2,'Gietijzeren braadpan','Gietijzeren braadpan voor hobbykoks die graag met kwaliteitsproducten koken.',119.95,16,'product-6.svg'),
+(7,2,'RVS steelpan','RVS steelpan voor hobbykoks die graag met kwaliteitsproducten koken.',39.95,17,'product-7.svg'),
+(8,2,'Grillpan','Grillpan voor hobbykoks die graag met kwaliteitsproducten koken.',59.95,18,'product-8.svg'),
+(9,3,'Siliconen bakvorm','Siliconen bakvorm voor hobbykoks die graag met kwaliteitsproducten koken.',19.95,19,'product-9.svg'),
+(10,3,'Springvorm','Springvorm voor hobbykoks die graag met kwaliteitsproducten koken.',24.95,20,'product-10.svg'),
+(11,3,'Muffinvorm','Muffinvorm voor hobbykoks die graag met kwaliteitsproducten koken.',22.95,21,'product-11.svg'),
+(12,3,'Cakevorm','Cakevorm voor hobbykoks die graag met kwaliteitsproducten koken.',18.95,22,'product-12.svg'),
+(13,4,'Zwarte truffelolie','Zwarte truffelolie voor hobbykoks die graag met kwaliteitsproducten koken.',24.95,23,'product-13.svg'),
+(14,4,'Premium saffraan','Premium saffraan voor hobbykoks die graag met kwaliteitsproducten koken.',14.95,24,'product-14.svg'),
+(15,4,'Vanille','Vanille voor hobbykoks die graag met kwaliteitsproducten koken.',12.95,25,'product-15.svg'),
+(16,4,'Zeezout','Zeezout voor hobbykoks die graag met kwaliteitsproducten koken.',8.95,26,'product-16.svg');
+INSERT IGNORE INTO users (id,name,email,password_hash,role) VALUES
+(1,'Emma','emma@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
+(2,'Lisa','lisa@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
+(3,'Thomas','thomas@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
+(4,'Noah','noah@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer'),
+(5,'Sara','sara@example.test','$2y$12$D0QW6Zu5Wx6S4MSXmQPGbut4P5sBoIwtOcF9L.NU1/nGsw6ODKje2','customer');
